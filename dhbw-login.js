@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Moodle DHBW Auto Login
-// @namespace    https://example.local
+// @namespace    https://github.com/Crafter-Y
 // @version      0.2
 // @description  Automatic login to the DHBW Moodle, because the session is terminated way to often
+// @author       Crafter-Y
+// @homepage     https://github.com/Crafter-Y/dhbw-moodle-login-tm
 // @match        https://moodle.dhbw.de/simplesaml/module.php/multiauth/discovery*
 // @match        https://moodle.dhbw.de/simplesaml/module.php/core/loginuserpassorg*
 // @run-at       document-end
